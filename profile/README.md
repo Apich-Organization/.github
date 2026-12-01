@@ -19,9 +19,9 @@ We maintain the runtimes, compilers, serialization formats and numerical engines
 | **ensia** | LLVM obfuscator: fifteen passes in a twelve-stage cascade, with no central interpreter to devirtualize | [repo](https://github.com/Apich-Organization/ensia) · [site](https://apich.org/projects/ensia/) · [DOI](https://doi.org/10.5281/zenodo.20149843) |
 | **bincode-next** | Binary serialization for Rust, with zero-copy decoding | [repo](https://github.com/Apich-Organization/bincode) · [site](https://apich.org/projects/bincode/) · [DOI](https://doi.org/10.6084/m9.figshare.31410402) |
 | **rssn** | Computer algebra and numerical kernels: symbolic rewriting on an e-graph, dimensions in every term | [repo](https://github.com/Apich-Organization/rssn) · [site](https://apich.org/projects/rssn/) · [DOI](https://doi.org/10.6084/m9.figshare.31044715) |
+| **aevia** | A functional language that rejects dimensionally inconsistent expressions before the program runs | [repo](https://github.com/Apich-Organization/aevia) · [site](https://apich.org/projects/aevia/) · [DOI](https://doi.org/10.6084/m9.figshare.35156686) |
 | **cargo-slide** | Code-driven presentations: Typst typesetting with a native Rust runtime | [repo](https://github.com/Apich-Organization/cargo-slide) · [site](https://apich.org/projects/cargo-slide/) |
 | **virtue** | A small helper for writing proc-macro derives, with no required dependencies | [repo](https://github.com/Apich-Organization/virtue) · [site](https://apich.org/projects/virtue/) |
-| **aevia** | A functional language that rejects dimensionally inconsistent expressions before the program runs | [repo](https://github.com/Apich-Organization/aevia) · [site](https://apich.org/projects/aevia/) |
 
 Versions, feature detail and install instructions live on the site, which is refreshed from each project's release source. Work in the lab is not listed here until it has a release.
 
